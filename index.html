@@ -573,9 +573,10 @@
     <div class="ctl"><button class="btn primary" type="button" id="go">Start</button><button class="btn" type="button" id="reset">Reset</button></div></div>
   <div class="card"><div class="lab">AI study helper</div>
     <div class="chips" id="chips"><button class="btn" type="button" data-fill="Quiz me on ">Quiz me</button><button class="btn" type="button" data-fill="Explain simply: ">Explain</button><button class="btn" type="button" data-fill="Make me a 3-day study plan for ">Study plan</button></div>
-    <div id="msgs" aria-live="polite"><div class="m ai">What are we tackling? I can quiz you, explain a topic, or plan your study week.</div></div>
+    <div id="msgs" aria-live="polite"><div class="m ai">sa</div></div>
     <div class="send"><input type="text" id="q" aria-label="Message your study buddy" placeholder="Ask your study buddy" maxlength="500"><button class="btn primary" type="button" id="sendBtn">Send</button></div>
-    <div class="mu" id="aiNote" hidden style="font-size:13px;margin-top:10px">so the AI helper needs a server and isn't available in this offline version yet. The timer and everything else work so study with other AI not from sebastian also known as greed(⊙_⊙).</div></div>
+    <div class="mu" id="aiNote" hidden style="font-size:13px;margin-top:10px">so the AI helper needs a server and isn't available in this offline version yet. The timer and everything else work so study with other AI note from sebastian also known as greed(⊙_⊙) and rubber duck bitchs<br>so guys this webapp is a fast one i didn'tput much
+      time in it coz of schooland all that shit but this is specifically made for the 5 FIVE but not everyone is going for school so its for Mwezi,ben,chipa and yours truly Sebastian<br>bitches.</div></div>
 </section>
 
 <section id="grades">
@@ -589,16 +590,18 @@
 
 <section id="status"></section>
 </main>
-  <footer>Made for my best friend precious from sebastian we got this</footer>
+  
 
 <input type="file" id="bkFile" accept="application/json,.json" hidden>
 <script>
+  // plus this needs cleaning i didn't have time but this is a prototype i used ai after showing it my code anyway u get the situation 
+  // ok so not everything in here i coded myself i used ai with modules i don't understand and code that i also do sadsmiles 🤓
 var bkMsg = '';
-// Storage key and backup tag keep their original spelling so existing data and backups still load.
+// Storage key and backup tag keep their original spelling so existing data and backups still load this is crucial 
 var KEY = 'studydy.app.v1';
 var TITLE = 'STU.DY – Student Life Hub';
 var TABS = ['home', 'habits', 'money', 'study', 'grades', 'status'];
-// Edit to match your university's grading scale: [minimum %, letter, points]
+// Edit to match my university's grading scale: [minimum %, letter, points]
 var SCALE = [[80,'A',4],[70,'B',3],[60,'C',2],[50,'D',1],[0,'F',0]];
 var MODES = {focus:25, short:5, long:15};
 var TICK = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="var(--on)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.5 3.5L13 4.5"/></svg>';
